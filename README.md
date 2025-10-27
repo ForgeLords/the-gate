@@ -1,5 +1,7 @@
 # The Gate
 
+![Jump Fail GIF](https://media1.tenor.com/m/L24gP-LHfUgAAAAC/gate-jump.gif)
+
 The Gate is the entry point into ForgeLords.
 
 This is where new members request to join the tribe.  
@@ -10,6 +12,12 @@ ForgeLords is for people who learn by building.
 If that’s you, you’re in the right place.
 
 ## How to Join
+
+> [!NOTE]
+>
+> You'll need a GitHub account to submit a join request.  
+> If you don't have one yet, follow GitHub's guide:  
+> 👉 [Creating a GitHub account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account)
 
 1. Open the Join Request Form:
 
