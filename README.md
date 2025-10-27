@@ -9,8 +9,6 @@ We simply want to know who you are, why you're here, and where you're starting f
 ForgeLords is for people who learn by building.  
 If that’s you, you’re in the right place.
 
----
-
 ## How to Join
 
 1. Open the Join Request Form:
@@ -21,8 +19,6 @@ If that’s you, you’re in the right place.
 
 3. Submit the issue.  
     A reviewer will respond to your request.
-
----
 
 ## What Happens After
 
@@ -38,8 +34,6 @@ If not accepted right now:
 
 No one is turned away forever.
 
----
-
 ## Why We Ask These Questions
 
 We don’t use exams or coding tests at the entry stage.  
@@ -51,8 +45,6 @@ We just need to understand:
 
 Where you *start* is not important.  
 Where you *go* is.
-
----
 
 ## Values
 

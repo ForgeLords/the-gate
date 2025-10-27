@@ -42,15 +42,6 @@ body:
       required: true
 
   - type: input
-    id: discord_username
-    attributes:
-      label: Your Discord Username
-      description: We collaborate, build, and talk in Discord.
-      placeholder: "example: user#0001"
-    validations:
-      required: true
-
-  - type: input
     id: email
     attributes:
       label: Your Email
