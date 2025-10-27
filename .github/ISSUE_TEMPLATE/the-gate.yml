@@ -1,0 +1,70 @@
+name: "Enter the Gate"
+description: "Request to join ForgeLords."
+title: "Gate Entry - <your GitHub username>"
+labels: ["pending-review"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome. You're at the Gate.
+
+        ForgeLords is a place for people who learn by *building*.
+        We just need a few details so we know how to support your journey.
+
+  - type: textarea
+    id: about
+    attributes:
+      label: Tell us about yourself
+      description: Just a couple sentences is fine.
+      placeholder: "What's your background? What brought you here?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: experience
+    attributes:
+      label: Your current experience level
+      description: This helps us direct you to the right starting point.
+      options:
+        - Beginner (Have not built a full project)
+        - Experienced (Have built or worked on projects before)
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why do you want to join ForgeLords?
+      description: Be honest and real, no pressure.
+      placeholder: "I want to build real projects and grow with others..."
+    validations:
+      required: true
+
+  - type: input
+    id: discord_username
+    attributes:
+      label: Your Discord Username
+      description: We collaborate, build, and talk in Discord.
+      placeholder: "example: user#0001"
+    validations:
+      required: true
+
+  - type: input
+    id: email
+    attributes:
+      label: Your Email
+      description: Used only for onboarding and communication only.
+      placeholder: "you@example.com"
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        After you submit:
+        - A reviewer will look over your entry.
+        - If accepted, you’ll receive next steps and an invite.
+        - If not accepted right now, we’ll guide you on what to improve before reapplying.
+
+        Thanks for taking the first step. We’re glad you’re here.
