@@ -1,6 +1,6 @@
 name: "Enter the Gate"
 description: "Request to join ForgeLords."
-title: "Gate Entry - <your GitHub username>"
+title: "Gate Entry - <your name>"
 labels: ["pending-review"]
 
 body:

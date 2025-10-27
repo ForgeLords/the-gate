@@ -17,11 +17,19 @@ If that’s you, you’re in the right place.
 >
 > You'll need a GitHub account to submit a join request.  
 > If you don't have one yet, follow GitHub's guide:  
-> 👉 [Creating a GitHub account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account)
+> 👉 <a href="https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account"
+  target="_blank"
+  rel="noopener noreferrer">
+  Creating a GitHub account
+</a>
 
 1. Open the Join Request Form:
 
-    👉 [Submit Your Entry to The Gate](https://github.com/ForgeLords/the-gate/issues/new?template=join.yml)
+    👉 <a href="https://github.com/ForgeLords/the-gate/issues/new?template=join.yml"
+      target="_blank"
+      rel="noopener noreferrer">
+      Submit Your Entry to The Gate
+    </a>
 
 2. Fill it out honestly.
 
