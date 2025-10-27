@@ -54,7 +54,7 @@ body:
     id: email
     attributes:
       label: Your Email
-      description: Used only for onboarding and communication only.
+      description: Used only for onboarding and communication.
       placeholder: "you@example.com"
     validations:
       required: true
